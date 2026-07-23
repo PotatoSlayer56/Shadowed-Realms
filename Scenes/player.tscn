@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://b6g5fdpuutlsh"]
+
+[ext_resource type="Script" uid="uid://cedan5h4tul5g" path="res://Scripts/Local/player.gd" id="1_v0iea"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_hunv0"]
+radius = 16.03122
+
+[node name="player" type="CharacterBody2D" unique_id=1205293243]
+script = ExtResource("1_v0iea")
+
+[node name="collision" type="CollisionShape2D" parent="." unique_id=341766793]
+shape = SubResource("CircleShape2D_hunv0")
+
+[node name="dashCooldown" type="Timer" parent="." unique_id=1788288544]
